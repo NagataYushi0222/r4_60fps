@@ -1,0 +1,48 @@
+profiles:
+  baseline_cpu100:
+    cpu_clock_percent: 100
+    emulation_speed_percent: 100
+    fast_forward: false
+    patch: null
+    state_path: "states/race_start.state"
+    input_replay: "inputs/baseline_replay.json"
+    output_dir: "traces/baseline_cpu100"
+
+  baseline_cpu200_no_patch:
+    cpu_clock_percent: 200
+    emulation_speed_percent: 100
+    fast_forward: false
+    patch: null
+    state_path: "states/race_start.state"
+    input_replay: "inputs/baseline_replay.json"
+    output_dir: "traces/baseline_cpu200_no_patch"
+
+  known_fail_cpu200_double_speed:
+    cpu_clock_percent: 200
+    emulation_speed_percent: 100
+    fast_forward: false
+    patch: null
+    state_path: "states/race_start.state"
+    input_replay: "inputs/simple_accel_30s.json"
+    output_dir: "traces/known_fail_cpu200_double_speed"
+    expected_result: "FAIL_DOUBLE_SPEED"
+
+  current_cpu200_patch:
+    cpu_clock_percent: 200
+    emulation_speed_percent: 100
+    fast_forward: false
+    patch: "patches/active/r4_current_patch.lua"
+    state_path: "states/race_start.state"
+    input_replay: "inputs/simple_accel_30s.json"
+    output_dir: "traces/current"
+    expected_result: "UNKNOWN"
+
+  dummy_success_cpu200_render60_game1x:
+    cpu_clock_percent: 200
+    emulation_speed_percent: 100
+    fast_forward: false
+    patch: null
+    state_path: "states/race_start.state"
+    input_replay: "inputs/simple_accel_30s.json"
+    output_dir: "traces/known_success_cpu200_render60_game1x"
+    expected_result: "SUCCESS_CANDIDATE"

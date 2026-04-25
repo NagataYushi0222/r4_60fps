@@ -1,0 +1,47 @@
+project:
+  name: "r4-60fps-lab"
+  game: "R4: Ridge Racer Type 4"
+  goal: "Internal 60fps with CPU overclock as headroom, not game speedup"
+  phase: "semi_auto_trace_loop"
+
+game:
+  region: "USA"
+  serial: "FILL_ME_AFTER_DISC_ID_CHECK"
+  rom_path: "roms/R4 - Ridge Racer Type 4 (USA).cue"
+  bios_path: "bios/SCPH-5501 (1).BIN"
+  rom_sha256: "DO_NOT_COMPUTE_UNLESS_NEEDED"
+
+emulator:
+  primary: "PCSX-Redux"
+  secondary: "DuckStation"
+  control_mode: "semi_auto"
+
+  # CPU overclock is allowed only as performance headroom.
+  cpu_clock_percent: 200
+
+  # This must always remain 100.
+  emulation_speed_percent: 100
+
+  fast_forward: false
+  frame_skip: false
+
+test:
+  duration_seconds: 10
+  target_vblanks: 600
+  state_path: "states/race_start.state"
+  input_replay: "inputs/simple_accel_30s.json"
+
+paths:
+  active_patch: "patches/active/r4_current_patch.lua"
+  address_watches: "config/address_watches.yaml"
+  lua_trace: "lua/r4_trace.lua"
+  lua_apply_patch: "lua/r4_apply_patch.lua"
+  lua_input_replay: "lua/r4_input_replay.lua"
+  lua_exit_after: "lua/r4_exit_after.lua"
+
+outputs:
+  trace_dir: "traces/current"
+  capture_dir: "captures/current"
+  metrics_path: "traces/current/metrics.json"
+  score_path: "traces/current/score.json"
+  report_path: "reports/current_report.md"

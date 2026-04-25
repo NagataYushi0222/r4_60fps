@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "result": "SUCCESS_CANDIDATE",
+  "cpu_clock_percent": 200.0,
+  "emulation_speed_percent": 100.0,
+  "fast_forward": false,
+  "measurement_status": null,
+  "game_time_ratio_vs_cpu100": 1.0,
+  "car_distance_ratio_vs_cpu100": 1.0,
+  "unique_frame_ratio_vs_cpu100": 2.0,
+  "crashed": false,
+  "input_worked": true,
+  "metrics_path": "traces/known_success_cpu200_render60_game1x/metrics.json",
+  "baseline_path": "traces/baseline_cpu100/metrics.json",
+  "reasons": [
+    "Unique frames increased while game time and car distance stayed near baseline."
+  ]
+}

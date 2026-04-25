@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "description": "Placeholder fixed-input replay for baseline measurements.",
+  "steps": [
+    {
+      "start_vblank": 1,
+      "end_vblank": 600,
+      "buttons": [
+        "CROSS"
+      ]
+    }
+  ]
+}

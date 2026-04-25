@@ -1,0 +1,11 @@
+roms/*
+bios/*
+states/*.state
+states/*.sav
+captures/**/*.png
+captures/**/*.bmp
+captures/**/*.raw
+*.log
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result": "NEEDS_ADDRESS_WATCHES",
+  "cpu_clock_percent": 200.0,
+  "emulation_speed_percent": 100.0,
+  "fast_forward": false,
+  "measurement_status": "address_watches_not_configured",
+  "gpu_render_updates_status": "not_configured",
+  "game_time_ratio_vs_cpu100": null,
+  "car_distance_ratio_vs_cpu100": null,
+  "unique_frame_ratio_vs_cpu100": null,
+  "crashed": false,
+  "input_worked": true,
+  "metrics_path": "traces/current/metrics.json",
+  "baseline_path": "traces/baseline_cpu100/metrics.json",
+  "reasons": [
+    "VSync tracing worked, but game timer and car-position address watches are not configured yet.",
+    "This run cannot be classified as SUCCESS_CANDIDATE or FAIL_DOUBLE_SPEED until game_time and car_distance metrics are available.",
+    "gpu_render_updates is not configured as a real render-update counter and must not be treated as unique frames."
+  ]
+}

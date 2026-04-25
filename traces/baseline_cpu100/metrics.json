@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile": "baseline_cpu100",
+  "sample_type": "dummy_normal_speed",
+  "cpu_clock_percent": 100,
+  "emulation_speed_percent": 100,
+  "fast_forward": false,
+  "duration_real_seconds": 10.0,
+  "duration_game_seconds": 10.0,
+  "car_distance": 100.0,
+  "unique_frames": 300,
+  "vblank_count": 600,
+  "gpu_render_updates": 300,
+  "crashed": false,
+  "input_worked": true
+}

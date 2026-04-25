@@ -1,0 +1,56 @@
+address_watches:
+  status: "not_configured"
+  notes: "Candidate RAM addresses only. Do not edit ROM or BIOS. Fill these after evidence from PCSX-Redux tracing."
+
+  required_for_speed_scoring:
+    - game_timer
+    - car_x
+    - car_y
+    - car_z
+    - car_speed
+
+  candidates:
+    game_timer:
+      address: null
+      type: null
+      endian: "little"
+      scale: null
+      source: null
+      confidence: "unknown"
+      notes: "Find a timer that advances with race/game time, not emulator wall-clock time."
+
+    car_x:
+      address: null
+      type: null
+      endian: "little"
+      scale: null
+      source: null
+      confidence: "unknown"
+      notes: "Candidate world/local X coordinate for the player car."
+
+    car_y:
+      address: null
+      type: null
+      endian: "little"
+      scale: null
+      source: null
+      confidence: "unknown"
+      notes: "Candidate world/local Y coordinate for the player car."
+
+    car_z:
+      address: null
+      type: null
+      endian: "little"
+      scale: null
+      source: null
+      confidence: "unknown"
+      notes: "Candidate world/local Z coordinate for the player car."
+
+    car_speed:
+      address: null
+      type: null
+      endian: "little"
+      scale: null
+      source: null
+      confidence: "unknown"
+      notes: "Candidate player car speed or movement delta."

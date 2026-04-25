@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "description": "Placeholder fixed acceleration input for semi-automatic PCSX-Redux tests.",
+  "steps": [
+    {
+      "start_vblank": 1,
+      "end_vblank": 1800,
+      "buttons": [
+        "CROSS"
+      ]
+    }
+  ]
+}

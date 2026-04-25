@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "profile": "dummy_success_cpu200_render60_game1x",
+  "sample_type": "dummy_success_candidate",
+  "cpu_clock_percent": 200,
+  "emulation_speed_percent": 100,
+  "fast_forward": false,
+  "duration_real_seconds": 10.0,
+  "duration_game_seconds": 10.0,
+  "car_distance": 100.0,
+  "unique_frames": 600,
+  "vblank_count": 600,
+  "gpu_render_updates": 600,
+  "crashed": false,
+  "input_worked": true
+}

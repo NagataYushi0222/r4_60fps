@@ -1,0 +1,28 @@
+thresholds:
+  allowed_cpu_clock_percent:
+    min: 100
+    max: 300
+
+  required_emulation_speed_percent: 100
+  fast_forward_allowed: false
+
+  test_duration_seconds: 10
+
+  game_time_ratio_vs_cpu100:
+    min: 0.95
+    max: 1.05
+
+  car_distance_ratio_vs_cpu100:
+    min: 0.90
+    max: 1.10
+
+  unique_frame_ratio_vs_cpu100:
+    success_min: 1.70
+    success_max: 2.30
+
+  double_speed_failure:
+    game_time_ratio_min: 1.70
+    car_distance_ratio_min: 1.50
+
+  crash_allowed: false
+  input_required: true
